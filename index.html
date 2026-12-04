@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PumpkinMC - Creative Building Server</title>
+<style>
+  * { border-radius: 0; box-sizing: border-box; }
+
+  :root {
+    --orange: #e8740c;
+    --dark-orange: #b85c08;
+    --green: #3f7a2e;
+    --dark: #1a1a1a;
+    --cream: #f7f1e1;
+  }
+
+  body {
+    font-family: "Courier New", Courier, monospace;
+    background: var(--cream);
+    color: var(--dark);
+    margin: 0;
+  }
+
+  .bar {
+    background: var(--dark);
+    color: #ffffff;
+    text-align: center;
+    padding: 18px 16px;
+    border-bottom: 4px solid var(--orange);
+  }
+
+  .bar h1 {
+    font-size: 34px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin: 0;
+  }
+
+  .bar .tag { font-size: 15px; letter-spacing: 2px; margin-top: 8px; }
+
+  .pixel-strip {
+    height: 10px;
+    background: var(--orange);
+    border-top: 2px solid var(--dark-orange);
+  }
+
+  section {
+    margin: 16px auto;
+    width: 92%;
+  }
+
+  .card {
+    background: #ffffff;
+    border: 3px solid var(--dark);
+    border-left: 8px solid var(--orange);
+    padding: 14px 18px;
+    margin-bottom: 12px;
+  }
+
+  .card h2 {
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0;
+  }
+
+  .addr-box {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 10px;
+  }
+
+  .port-box {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 6px;
+  }
+
+  .copy {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: var(--orange);
+    color: #ffffff;
+    border: 3px solid var(--dark);
+    padding: 6px 14px;
+    margin-top: 10px;
+    cursor: pointer;
+    display: inline-block;
+  }
+
+  .copy.done { background: var(--green); }
+
+  .addr-box::after, .port-box::after { content: ""; }
+
+  .spec-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .chip {
+    background: var(--dark);
+    color: #ffffff;
+    border: 3px solid var(--dark);
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  .chip span { font-size: 16px; }
+
+  .about ul {
+    list-style: square;
+    margin: 10px 0 0 20px;
+  }
+
+  .about li { font-size: 14px; margin-bottom: 6px; }
+
+  .steps h2 { font-size: 18px; text-transform: uppercase; letter-spacing: 2px; margin: 0; }
+  .steps ol { list-style: none; margin: 12px 0 0 0; }
+  .steps li { font-size: 14px; margin-bottom: 10px; padding: 8px 12px; border-left: 6px solid var(--green); }
+
+  footer {
+    margin-top: 20px;
+    background: var(--dark);
+    color: #ffffff;
+    text-align: center;
+    padding: 16px;
+    border-top: 4px solid var(--orange);
+    letter-spacing: 2px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <h1>PumpkinMC</h1>
+  <div class="tag">Creative Building Minecraft Server &bull; 47.184.87.185</div>
+</div>
+
+<div class="pixel-strip"></div>
+
+<section class="addresses">
+  <div class="card">
+    <h2>Java Edition</h2>
+    <div class="addr-box" data-copy="47.184.87.185:2326">47.184.87.185:2326</div>
+    <button class="copy" data-copy="47.184.87.185:2326">Copy Address</button>
+  </div>
+  <div class="card">
+    <h2>Bedrock Edition</h2>
+    <div class="addr-box" data-copy="47.184.87.185">47.184.87.185</div>
+    <button class="copy" data-copy="47.184.87.185">Copy Address</button>
+    <div class="port-box" data-copy="2324">Port: 2324</div>
+    <button class="copy" data-copy="2324">Copy Port</button>
+  </div>
+</section>
+
+<section class="specs">
+  <div class="spec-row">
+    <div class="chip">PumpkinMC Server Software</div>
+    <div class="chip">64 GB RAM</div>
+    <div class="chip">14700K CPU</div>
+    <div class="chip">Creative Build Server</div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="card">
+    <h2>About The Server</h2>
+    <ul class="about-ul">
+      <li>A creative building server running on PumpkinMC server software</li>
+      <li>Powerful hardware: 64 GB RAM and a 14700K class CPU, so big builds and many builders run smoothly</li>
+      <li>Open plots, unlimited blocks, and room for every builder</li>
+      <li>Bring your friends and join on Java or Bedrock clients</li>
+    </ul>
+  </div>
+</section>
+
+<section class="steps">
+  <h2>How To Join</h2>
+  <ol class="steps">
+    <li>BEDROCK: Click play, go to "servers" then scroll down and go to add server, fill out the info and click "add and play"</li>
+    <li>JAVA: Click "Multiplayer" then "Add server" and then fill out the info and click done.</li>
+  </ol>
+</section>
+
+<div class="pumpkin">
+<svg width="176" height="128" viewBox="0 0 11 8" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" style="display:block;margin:14px auto 10px auto;">
+  <rect x="5" y="0" width="2" height="1" fill="#3f7a2e"/>
+  <rect x="5" y="1" width="1" height="1" fill="#2e5c22"/>
+  <rect x="2" y="2" width="7" height="1" fill="#e8740c"/>
+  <rect x="1" y="3" width="9" height="1" fill="#e8740c"/>
+  <rect x="1" y="4" width="9" height="1" fill="#e8740c"/>
+  <rect x="1" y="5" width="9" height="1" fill="#e8740c"/>
+  <rect x="2" y="6" width="7" height="1" fill="#e8740c"/>
+  <rect x="3" y="3" width="1" height="1" fill="#1a1a1a"/>
+  <rect x="7" y="3" width="1" height="1" fill="#1a1a1a"/>
+  <rect x="5" y="4" width="1" height="1" fill="#1a1a1a"/>
+  <rect x="4" y="5" width="3" height="1" fill="#1a1a1a"/>
+</svg>
+</div>
+
+<footer>
+  PumpkinMC Creative Server &bull; Java :2326 &bull; Bedrock :2324
+</footer>
+
+<script>
+  function showCopied(btn, text) {
+    btn.textContent = "Copied: " + text;
+    btn.classList.add("done");
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  document.querySelectorAll(".copy").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var text = btn.getAttribute("data-copy");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { showCopied(btn, text); });
+      } else {
+        fallbackCopy(text);
+        showCopied(btn, text);
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
